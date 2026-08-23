@@ -19,6 +19,3 @@ made to work on real, awkward data rather than benchmarks that have already been
 
 Python · PyTorch · scikit-learn · NumPy · C · CUDA · OpenMP · Java · Verilog
 
-### Elsewhere
-
-Reachable at [stdigenis@gmail.com](mailto:stdigenis@gmail.com).
